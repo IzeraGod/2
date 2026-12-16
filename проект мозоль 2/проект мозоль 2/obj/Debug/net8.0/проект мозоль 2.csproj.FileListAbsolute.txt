@@ -1,0 +1,14 @@
+C:\Users\25301266\source\repos\проект мозоль 2\проект мозоль 2\bin\Debug\net8.0\проект мозоль 2.exe
+C:\Users\25301266\source\repos\проект мозоль 2\проект мозоль 2\bin\Debug\net8.0\проект мозоль 2.deps.json
+C:\Users\25301266\source\repos\проект мозоль 2\проект мозоль 2\bin\Debug\net8.0\проект мозоль 2.runtimeconfig.json
+C:\Users\25301266\source\repos\проект мозоль 2\проект мозоль 2\bin\Debug\net8.0\проект мозоль 2.dll
+C:\Users\25301266\source\repos\проект мозоль 2\проект мозоль 2\bin\Debug\net8.0\проект мозоль 2.pdb
+C:\Users\25301266\source\repos\проект мозоль 2\проект мозоль 2\obj\Debug\net8.0\проект мозоль 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\25301266\source\repos\проект мозоль 2\проект мозоль 2\obj\Debug\net8.0\проект мозоль 2.AssemblyInfoInputs.cache
+C:\Users\25301266\source\repos\проект мозоль 2\проект мозоль 2\obj\Debug\net8.0\проект мозоль 2.AssemblyInfo.cs
+C:\Users\25301266\source\repos\проект мозоль 2\проект мозоль 2\obj\Debug\net8.0\проект мозоль 2.csproj.CoreCompileInputs.cache
+C:\Users\25301266\source\repos\проект мозоль 2\проект мозоль 2\obj\Debug\net8.0\проект мозоль 2.dll
+C:\Users\25301266\source\repos\проект мозоль 2\проект мозоль 2\obj\Debug\net8.0\refint\проект мозоль 2.dll
+C:\Users\25301266\source\repos\проект мозоль 2\проект мозоль 2\obj\Debug\net8.0\проект мозоль 2.pdb
+C:\Users\25301266\source\repos\проект мозоль 2\проект мозоль 2\obj\Debug\net8.0\проект мозоль 2.genruntimeconfig.cache
+C:\Users\25301266\source\repos\проект мозоль 2\проект мозоль 2\obj\Debug\net8.0\ref\проект мозоль 2.dll
